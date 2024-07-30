@@ -5,6 +5,7 @@
     - Code Formatter 설정
         - ./.idea 에 위치한 `naver-intellij-formatter.xml` 파일을 이용하여 설정
         - Settings -> CodeStyle -> Java -> Import Scheme
+        - Settings -> Tools -> Actions on save -> reformat code, Optimize imports 활성화
     - CheckStyle 설정
         - Plugin CheckStyle 설치
         - ./.idea 에 위치한 `naver-checkstyle-rules.xml` 파일을 이용하여 설정
