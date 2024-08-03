@@ -29,3 +29,4 @@
 
 - PR 시 1 명 이상의 Approve 가 필요합니다.
 - PR Review 시에는 엄격한 기준으로 각자의 의견을 제시합니다. 궁극적 목표는 "팀으로서의 코드"를 생산하는 것입니다.
+- `develop` 브랜치에 merge 시 `Squash and merge` 방법을 사용합니다.
