@@ -35,4 +35,8 @@ https://meetup.nhncloud.com/posts/106
   - main : 실제 배포 가능한 상태
     - develop : 개발이 완료된 기능들
       - { feature | fix | chore | refactor }/#issueNumber : 해당 이슈를 해결하는 브랜치 
-- Fork 해서 각자 fork repository에서 develop 에서 이슈에 대한 브랜치를 분기하고 작업이 완료되면 PR을 develop 으로 요청합니다
+- 기존 Fork -> PR 방법의 경우 불편한 점이 너무나 많았습니다. 때문에 방식을 변경하였습니다.
+- Remote (Kernel360/E2E-TALKKA) 에서 작업을 합니다.
+  - local 에서 develop 최신화 -> Branch 분기 (feature/#N)
+  - local 의 해당 branch 에서 작업 이후 remote 에 push / PR
+
