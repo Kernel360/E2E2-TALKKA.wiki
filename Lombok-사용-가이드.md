@@ -10,7 +10,7 @@
 
 ## Entity
 ```
-@Entity
+@Entity(name = "table_name")
 @Getter
 @Builder
 @ToString
