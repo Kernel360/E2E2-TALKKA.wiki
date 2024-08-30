@@ -19,16 +19,6 @@
 ```
 - `@Setter` 의 경우 "필요한 부분" 에만 적용해야합니다.
 
-## Dto
-```
-@Getter
-@Builder
-@ToString
-@NoArgsConstructor
-@AllArgsConstructor
-```
-
-
 ## Service / Controller
 - `private final`로 autowired 되는 방식을 사용합니다. 
 - 따라서 `@RequiredArgsConstructor` 를 사용합니다.
